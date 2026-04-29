@@ -1,1 +1,2 @@
 # Mobile-Sales-Analysis
+I created this Mobile Sales Dashboard project to demonstrate my ability to transform raw data into meaningful business insights using data analysis tools. The main objective was to analyze sales performance, customer trends, and product-level data in a structured and visually appealing way. This project helped me apply concepts like data cleaning, modeling, and visualization to solve real-world business problems.
